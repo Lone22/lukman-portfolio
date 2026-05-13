@@ -138,8 +138,7 @@ useEffect(() => {
 </nav>
 
       {/* HERO */}
-      <section className="relative mx-auto grid min-h-[85vh] max-w-7xl items-center gap-12 px-6 py-16 md:grid-cols-2">
-
+<section className="relative z-10 mx-auto grid min-h-[85vh] max-w-7xl items-center gap-12 px-6 py-16 text-center md:grid-cols-2 md:text-left">
         {/* GLOW EFFECTS */}
         <div className="absolute left-[-120px] top-20 h-72 w-72 rounded-full bg-purple-600/30 blur-3xl" />
 
@@ -169,7 +168,7 @@ useEffect(() => {
             AI-powered problem solving.
           </p>
 
-          <div className="flex flex-wrap gap-4">
+          <div className="flex flex-wrap justify-center gap-4 md:justify-start">
             <a
               href="#projects"
               className="rounded-full bg-cyan-400 px-7 py-3 font-semibold text-[#0B0F19] transition hover:-translate-y-1 hover:bg-cyan-300"
@@ -185,13 +184,14 @@ useEffect(() => {
             </a>
           </div>
         </motion.div>
+        </section>
 
-       {/* PROFILE IMAGE + FLOATING BADGES */}
+      {/* PROFILE IMAGE + FLOATING BADGES */}
 <motion.div
   initial={{ opacity: 0, scale: 0.8 }}
   animate={{ opacity: 1, scale: 1 }}
   transition={{ duration: 0.8, delay: 0.2 }}
-  className="relative z-10 mx-auto flex h-[360px] w-[360px] items-center justify-center rounded-full bg-gradient-to-br from-cyan-400/30 to-purple-600/30 p-2 shadow-2xl shadow-cyan-500/20 md:h-[430px] md:w-[430px]"
+  className="relative z-10 mx-auto flex h-[260px] w-[260px] items-center justify-center rounded-full bg-gradient-to-br from-cyan-400/30 to-purple-600/30 p-2 shadow-2xl shadow-cyan-500/20 sm:h-[330px] sm:w-[330px] md:h-[430px] md:w-[430px]"
 >
   <Image
     src="/images/profile.jpg"
@@ -202,30 +202,29 @@ useEffect(() => {
   />
 
   <motion.div
-    animate={{ y: [0, -12, 0] }}
+    animate={{ y: [0, -10, 0] }}
     transition={{ duration: 3, repeat: Infinity }}
-    className="absolute -left-6 top-12 rounded-2xl border border-cyan-400/30 bg-[#0B0F19]/80 px-4 py-3 text-sm text-cyan-300 shadow-xl backdrop-blur-md"
+    className="absolute left-0 top-6 rounded-xl border border-cyan-400/30 bg-[#0B0F19]/80 px-3 py-2 text-xs text-cyan-300 shadow-xl backdrop-blur-md sm:-left-6 sm:top-12 sm:px-4 sm:py-3 sm:text-sm"
   >
     Frontend Dev
   </motion.div>
 
   <motion.div
-    animate={{ y: [0, 12, 0] }}
+    animate={{ y: [0, 10, 0] }}
     transition={{ duration: 3.5, repeat: Infinity }}
-    className="absolute -right-6 top-28 rounded-2xl border border-purple-400/30 bg-[#0B0F19]/80 px-4 py-3 text-sm text-purple-300 shadow-xl backdrop-blur-md"
+    className="absolute right-0 top-24 rounded-xl border border-purple-400/30 bg-[#0B0F19]/80 px-3 py-2 text-xs text-purple-300 shadow-xl backdrop-blur-md sm:-right-6 sm:top-28 sm:px-4 sm:py-3 sm:text-sm"
   >
     AI Student
   </motion.div>
 
   <motion.div
-    animate={{ y: [0, -10, 0] }}
+    animate={{ y: [0, -8, 0] }}
     transition={{ duration: 4, repeat: Infinity }}
-    className="absolute bottom-10 left-8 rounded-2xl border border-pink-400/30 bg-[#0B0F19]/80 px-4 py-3 text-sm text-pink-300 shadow-xl backdrop-blur-md"
+    className="absolute bottom-6 left-6 rounded-xl border border-pink-400/30 bg-[#0B0F19]/80 px-3 py-2 text-xs text-pink-300 shadow-xl backdrop-blur-md sm:bottom-10 sm:left-8 sm:px-4 sm:py-3 sm:text-sm"
   >
     Web Designer
   </motion.div>
 </motion.div>
-      </section>
 
       {/* ABOUT */}
       <motion.section
@@ -670,7 +669,7 @@ useEffect(() => {
 
         {/* GITHUB */}
         <a
-          href="https://github.com/kolawolehayhormikun"
+          href="https://github.com/Lone22"
           target="_blank"
           className="rounded-full border border-white/20 px-7 py-3 font-semibold text-white transition duration-300 hover:-translate-y-2 hover:border-cyan-400 hover:text-cyan-300 hover:shadow-xl hover:shadow-cyan-500/10"
         >
